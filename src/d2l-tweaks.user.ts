@@ -4,6 +4,7 @@
 // @version      0.11
 // @description  Add QoL changes to D2L's user interface
 // @author       Chris Moore
+// @license      Unlicense
 // @include      https://*.edu/d2l/*
 // @grant        none
 // @updateUrl    https://raw.githubusercontent.com/chrismooredev/d2l-tweaks/master/d2l-tweaks.user.js
